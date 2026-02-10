@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>軽井沢 - 少林寺拳法部 追いコン 2026</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">少林寺拳法部 追いコン 2026</div>
+            <nav class="nav">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-list" id="navList">
+                    <li><a href="index.html">TOP</a></li>
+                    <li><a href="kusatsu.html">Kusatsu</a></li>
+                    <li><a href="karuizawa.html" class="active">Karuizawa</a></li>
+                    <li><a href="lodge.html">Lodge</a></li>
+                    <li><a href="cars.html">Cars</a></li>
+                    <li><a href="info.html">Information</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-hero" id="pageHero">
+        <div class="page-hero-overlay"></div>
+        <h1 class="page-title">軽井沢</h1>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section">
+        <div class="container">
+            <h2 class="section-title">エリアマップ</h2>
+            <div class="map-container" id="mapContainer">
+                <img src="assets/images/karuizawa-map.jpg" alt="軽井沢マップ" class="map-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Old Karuizawa Section -->
+    <section class="section area-section">
+        <div class="container">
+            <h2 class="section-title">旧軽井沢エリア</h2>
+            <div class="spots-grid">
+                <!-- 旧軽井沢銀座 -->
+                <div class="spot-card" data-link="https://karuizawa-ginza.org/">
+                    <div class="spot-image">
+                        <img src="assets/images/kyu-ginza.jpg" alt="旧軽井沢銀座">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">旧軽井沢銀座</h3>
+                        <p class="spot-price">-</p>
+                        <p class="spot-description">軽井沢のメインストリート。お土産屋、カフェ、レストランが立ち並ぶショッピングエリア。</p>
+                    </div>
+                </div>
+
+                <!-- 雲場池 -->
+                <div class="spot-card" data-link="https://www.karuizawa-kankokyokai.jp/spot/kumoba/">
+                    <div class="spot-image">
+                        <img src="assets/images/kumoba.jpg" alt="雲場池">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">雲場池</h3>
+                        <p class="spot-price">無料</p>
+                        <p class="spot-description">「スワンレイク」とも呼ばれる美しい池。池の周りを散策できる遊歩道があり、紅葉シーズンは特に美しい。</p>
+                    </div>
+                </div>
+
+                <!-- ショーハウス記念館 -->
+                <div class="spot-card" data-link="https://www.karuizawa-shd.org/">
+                    <div class="spot-image">
+                        <img src="assets/images/shaw-house.jpg" alt="ショーハウス記念館">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">ショーハウス記念館</h3>
+                        <p class="spot-price">¥400</p>
+                        <p class="spot-description">軽井沢を避暑地として有名にしたA.C.ショー氏の別荘。軽井沢の歴史を学べる。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Karuizawa Section -->
+    <section class="section area-section">
+        <div class="container">
+            <h2 class="section-title">新軽井沢エリア</h2>
+            <div class="spots-grid">
+                <!-- 軽井沢駅 -->
+                <div class="spot-card" data-link="https://www.jreast.co.jp/estation/station/info.aspx?StationCd=479">
+                    <div class="spot-image">
+                        <img src="assets/images/station.jpg" alt="軽井沢駅">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">軽井沢駅</h3>
+                        <p class="spot-price">-</p>
+                        <p class="spot-description">新幹線も停まる軽井沢の玄関口。駅ビル内にもショップやレストランが充実。</p>
+                    </div>
+                </div>
+
+                <!-- 軽井沢プリンスショッピングプラザ -->
+                <div class="spot-card" data-link="https://www.karuizawa-psp.jp/">
+                    <div class="spot-image">
+                        <img src="assets/images/prince-plaza.jpg" alt="プリンスショッピングプラザ">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">軽井沢プリンスショッピングプラザ</h3>
+                        <p class="spot-price">-</p>
+                        <p class="spot-description">200以上の店舗が並ぶアウトレットモール。ファッション、雑貨、グルメが楽しめる。</p>
+                    </div>
+                </div>
+
+                <!-- 矢ヶ崎公園 -->
+                <div class="spot-card" data-link="https://www.karuizawa-kankokyokai.jp/spot/yagasaki/">
+                    <div class="spot-image">
+                        <img src="assets/images/yagasaki.jpg" alt="矢ヶ崎公園">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">矢ヶ崎公園</h3>
+                        <p class="spot-price">無料</p>
+                        <p class="spot-description">大きな池のある公園。散策や休憩に最適。冬はスケートリンクも登場。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Naka Karuizawa Section -->
+    <section class="section area-section">
+        <div class="container">
+            <h2 class="section-title">中軽井沢エリア</h2>
+            <div class="spots-grid">
+                <!-- ハルニレテラス -->
+                <div class="spot-card" data-link="https://www.hoshino-area.jp/harunireterrace/">
+                    <div class="spot-image">
+                        <img src="assets/images/harunire.jpg" alt="ハルニレテラス">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">ハルニレテラス</h3>
+                        <p class="spot-price">-</p>
+                        <p class="spot-description">ハルニレの木立に囲まれたおしゃれな複合施設。レストラン、カフェ、ショップが並ぶ。</p>
+                    </div>
+                </div>
+
+                <!-- 石の教会 -->
+                <div class="spot-card" data-link="https://www.stonechurch.jp/">
+                    <div class="spot-image">
+                        <img src="assets/images/stone-church.jpg" alt="石の教会">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">石の教会 内村鑑三記念堂</h3>
+                        <p class="spot-price">無料（見学可能時間あり）</p>
+                        <p class="spot-description">石とガラスで造られた独特な建築の教会。自然と一体化した美しい空間。</p>
+                    </div>
+                </div>
+
+                <!-- 軽井沢高原教会 -->
+                <div class="spot-card" data-link="https://www.karuizawachurch.org/">
+                    <div class="spot-image">
+                        <img src="assets/images/kogen-church.jpg" alt="軽井沢高原教会">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">軽井沢高原教会</h3>
+                        <p class="spot-price">無料</p>
+                        <p class="spot-description">森の中にたたずむ三角屋根の教会。100年以上の歴史を持つ軽井沢の象徴的な場所。</p>
+                    </div>
+                </div>
+
+                <!-- トンボの湯 -->
+                <div class="spot-card" data-link="https://www.hoshino-area.jp/tombonoyu/">
+                    <div class="spot-image">
+                        <img src="assets/images/tombonoyu.jpg" alt="トンボの湯">
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-name">トンボの湯</h3>
+                        <p class="spot-price">¥1,350</p>
+                        <p class="spot-description">源泉かけ流しの日帰り温泉。内湯と露天風呂でリフレッシュできる。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 少林寺拳法部 追いコン</p>
+            <p class="footer-contact">お問い合わせ: shorinji.oikon@example.com</p>
+        </div>
+    </footer>
+
+    <!-- Login Button -->
+    <button class="login-btn" id="loginBtn">
+        <i class="fas fa-lock"></i> Login
+    </button>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>管理者ログイン</h2>
+            <input type="password" id="passwordInput" placeholder="パスワードを入力">
+            <button id="loginSubmit">ログイン</button>
+            <p class="error-msg" id="errorMsg"></p>
+        </div>
+    </div>
+
+    <!-- Edit Panel -->
+    <div class="edit-panel" id="editPanel">
+        <div class="container">
+            <span class="edit-mode-label"><i class="fas fa-edit"></i> 編集モード</span>
+            <button class="btn-edit" id="editImagesBtn">画像一覧を変更</button>
+            <button class="btn-logout" id="logoutBtn">ログアウト</button>
+        </div>
+    </div>
+
+    <!-- Image Edit Modal -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>画像の変更</h2>
+            <div class="image-list" id="imageList">
+                <div class="image-item">
+                    <label>ページヘッダー背景</label>
+                    <input type="file" accept="image/*" data-image="page-hero">
+                    <p class="file-name">現在: karuizawa-hero.jpg</p>
+                </div>
+                <div class="image-item">
+                    <label>エリアマップ</label>
+                    <input type="file" accept="image/*" data-image="map">
+                    <p class="file-name">現在: karuizawa-map.jpg</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
